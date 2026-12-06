@@ -1,0 +1,157 @@
+{
+ "build": 1796577658,
+ "version": "1.0.43",
+ "notes": "Guild war arenas",
+ "minApp": "0.1.0",
+ "app": "0.1.0",
+ "files": {
+  "account.js": {
+   "sha256": "fdad33c52ca551a222b542b989ca6f3990024bfff21152e718b9abbee9915509",
+   "size": 37114
+  },
+  "app.webmanifest": {
+   "sha256": "3436ed6efc568181ec2242e8f34ba06d7a1bacd1343a78019ad21e1a7d23ef54",
+   "size": 533
+  },
+  "favicon.ico": {
+   "sha256": "7b41e79e2608b5127c092b5e24bc30283717c3520af2ed3e4d841750e1c153b8",
+   "size": 6731
+  },
+  "game.js": {
+   "sha256": "82336ae50099dcc5ca03e72633073e2a5f0302eeb2595f75eb91e0a63ded591b",
+   "size": 2387629
+  },
+  "icon-16.png": {
+   "sha256": "7ce0768677e49ecc3ae8398fb9282131868f2dbc259622d188c86a18c56f4b0a",
+   "size": 756
+  },
+  "icon-180.png": {
+   "sha256": "60682499fcf20ff3e9d08fa5b6362272c961f492c75cafaefd56b554b6a0b95c",
+   "size": 18597
+  },
+  "icon-192.png": {
+   "sha256": "c40a94286d1fcb83ae0d0834e82e81fae91a657768398e5b6d8d2ac00efb7ea3",
+   "size": 20168
+  },
+  "icon-32.png": {
+   "sha256": "23459513814cdf6e2daa8c27a5140cec5f0a1a46357127a3ccb8d8bd62a60549",
+   "size": 2138
+  },
+  "icon-48.png": {
+   "sha256": "0cc6793d523c6c442169632206f2579544309b1fe57aff4b74d2a2c5cf5b74a9",
+   "size": 3783
+  },
+  "icon-512.png": {
+   "sha256": "ddf7fa73dbdaa2a6ca3e63685d70c46d49db14738ceeab1fd1699d5b2dc5d562",
+   "size": 64311
+  },
+  "icon-maskable-192.png": {
+   "sha256": "b81b0d98c5a779d0a471c3d15071a2386503ad674a26b5cd89847ec523e04398",
+   "size": 17758
+  },
+  "icon-maskable-512.png": {
+   "sha256": "f13bb2658e93bf5ad3761949b00910bd66b7dc6dc100ac16dc7252fd9b836a61",
+   "size": 57949
+  },
+  "index.html": {
+   "sha256": "10f6f394596e2f7b2fc5ba02ded36a57f5599d494048beb85ecd9d59f58fc93f",
+   "size": 49138
+  },
+  "move.js": {
+   "sha256": "ea108163e5658e1231da9d9c8e725d90a084bd654f046f536ebc23d46698cc60",
+   "size": 2397
+  },
+  "pak/gear_1.json": {
+   "sha256": "f182948663eccc392bbb5e7eea9ee0de465ba1e2f5ae13f2c398c5afd83bd7f2",
+   "size": 30374080
+  },
+  "pak/gear_10.json": {
+   "sha256": "939544b3bc8d520ab103a6cb21573db4ec942a23f79b5eef7e97bec3b4989fb8",
+   "size": 30355712
+  },
+  "pak/gear_11.json": {
+   "sha256": "213b9fedc11fb35cb05c14d033a9468c060f050ee3926ecc49d2fccc0afd1cbc",
+   "size": 30411790
+  },
+  "pak/gear_12.json": {
+   "sha256": "b580d0f8b3ebec5114a30a3a0798f87070d3feaaf19ec0c48b6a676bb1bde6e4",
+   "size": 30327082
+  },
+  "pak/gear_13.json": {
+   "sha256": "04159245685f9a84f976fc31173582b640e09c8081293c428ea6e3d3564c64a4",
+   "size": 30353083
+  },
+  "pak/gear_2.json": {
+   "sha256": "90098c425a4a3e1262f7a71dd80441b267f732b75a0dfdff1fb350765f194b53",
+   "size": 30397005
+  },
+  "pak/gear_3.json": {
+   "sha256": "ee8fcf5c907c5879507f5a22038e6015254671372e7120662b91e232d7e76eeb",
+   "size": 30360500
+  },
+  "pak/gear_4.json": {
+   "sha256": "f704de082845dea6fe75e3b48345827d81eacdea6fe95f51b723d066c6f91e2f",
+   "size": 30331711
+  },
+  "pak/gear_5.json": {
+   "sha256": "c002b3e36483d8b73d2087791d7b14552c9699e5853c015c2056e18959b11324",
+   "size": 30426066
+  },
+  "pak/gear_6.json": {
+   "sha256": "66ebedd3d913e2a3aa9e3d2ac18b7d94d09b37574a25fb3790275ec76e36cff9",
+   "size": 30403390
+  },
+  "pak/gear_7.json": {
+   "sha256": "675f7deccccc2755e17c2b1c10af7c9ed501653c3bf685a606a709d4148d8e05",
+   "size": 30265761
+  },
+  "pak/gear_8.json": {
+   "sha256": "cb0ca81fe712b82b1d3a2d2f39907a689132ba0fcf1406b76fa83c004c6f8827",
+   "size": 30437742
+  },
+  "pak/gear_9.json": {
+   "sha256": "d0fde5ac8fc85e57ad7408cdda3057a15388cc30f2790999c3c185f240bf2b3b",
+   "size": 30307501
+  },
+  "pak/heroes.json": {
+   "sha256": "78cd814d2346b41cc13a84f3c0b1b90c45cc50b7718b0bcf59450e5f5a1e44b4",
+   "size": 26166131
+  },
+  "pak/mounts_1.json": {
+   "sha256": "016583c18de1669f51baa34627ab7a1aeb577af93c562e801fe95d392298abe7",
+   "size": 23595955
+  },
+  "pak/mounts_2.json": {
+   "sha256": "731a5e3394be22539aa324272a2581ed81e294330123520f05302781f27547f6",
+   "size": 23568481
+  },
+  "pak/mounts_3.json": {
+   "sha256": "0419e3ae715b3c95cc7d850f388208f5f6ceecc0b0c8bda3fab2a09131ae3462",
+   "size": 23573925
+  },
+  "pak/world_1.json": {
+   "sha256": "26505689c510e4dadc9f847915d2cd966a13b527c89956623db3eb9f1e65bcb1",
+   "size": 31058348
+  },
+  "pak/world_2.json": {
+   "sha256": "9d70417f72a50403116c148571b5fef6c7828f33ce83fe73477d7853dde6c7a2",
+   "size": 30973048
+  },
+  "pak/world_3.json": {
+   "sha256": "45c067093a03aa9728276d6f8cbc4bd33b146ac3913aabeae3f2d72aa7c83928",
+   "size": 31179990
+  },
+  "pak/world_4.json": {
+   "sha256": "287ca4ee7795db7ed61fe2791a574c2d1b39c893ebc1eaad1afe659316bedea2",
+   "size": 30783827
+  },
+  "pwa.js": {
+   "sha256": "b49a2df0c8950fd61a1a2970966b36c7e2c27445f641a5befe175938e0e58ed8",
+   "size": 2885
+  },
+  "sw.js": {
+   "sha256": "a4bbf1b46217b7da9a81307a7551c6a7c2a836f3c1992989b69b06baa3e23298",
+   "size": 1874
+  }
+ }
+}
