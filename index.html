@@ -1,0 +1,86 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ember &amp; Ore</title><link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/icon-32.png"><link rel="apple-touch-icon" href="/icon-180.png"><meta name="theme-color" content="#0b1a1a">
+<meta name="description" content="Ember & Ore is a free idle pixel RPG. 26 classes, 12 realms, dragons to fly, dungeons, parties and gathering. Play in your browser, on PC or on your phone with one account.">
+<meta property="og:title" content="Ember & Ore"><meta property="og:description" content="Free idle pixel RPG. 26 classes, 12 realms, dragons to fly. Play in your browser, on PC or on your phone."><meta property="og:image" content="media/shot5.webp"><meta property="og:type" content="website">
+<link rel="preload" as="image" href="media/shot1.webp" type="image/webp">
+<style>
+:root{--bg:#0b1a1a;--panel:#10292a;--line:#1f4a48;--text:#e8f3ee;--mut:#9bb8b0;--ember:#ff7a3d;--ember2:#ffb067;--jade:#3fd6a6}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--text);font:16px/1.5 Nunito,system-ui,sans-serif;text-align:center;
+ background:radial-gradient(1200px 600px at 50% -10%,#1d4b44 0%,transparent 60%),radial-gradient(800px 400px at 50% 100%,#3a1a0e 0%,transparent 60%),var(--bg)}
+main{padding:40px 20px 24px;max-width:980px;margin:0 auto}
+h1{font-size:clamp(40px,7vw,60px);margin:0;letter-spacing:1px;background:linear-gradient(180deg,var(--ember2),var(--ember));-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 0 30px rgba(255,122,61,.25)}
+h2{font-size:24px;margin:48px 0 6px}
+.tag{color:var(--jade);font-weight:800;text-transform:uppercase;letter-spacing:3px;font-size:12px;margin-bottom:6px}
+p{color:var(--mut);margin:8px auto;max-width:640px}.btns{margin:22px 0 8px}a.b{display:inline-block;margin:8px;padding:14px 26px;border-radius:12px;font-weight:800;text-decoration:none;min-width:230px;transition:transform .1s}
+a.b:hover{transform:translateY(-2px)}a.p{background:linear-gradient(180deg,var(--ember2),var(--ember));color:#2a0f04;box-shadow:0 6px 20px rgba(255,122,61,.3)}
+a.s{background:var(--panel);color:var(--text);border:1px solid var(--line)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:18px auto 0;text-align:left;max-width:640px}.card b{color:var(--jade)}small{color:var(--mut)}
+/* screenshots */
+.show{position:relative;margin:28px auto 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.5);aspect-ratio:16/9;background:#081313}
+.show figure{position:absolute;inset:0;margin:0;opacity:0;transition:opacity .8s ease}.show figure.on{opacity:1}
+.show img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.025);transform-origin:left center}
+.show figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 18px 14px;background:linear-gradient(transparent,rgba(5,14,14,.88));font-weight:800;font-size:clamp(14px,2.2vw,20px);text-align:left}
+.show button{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:rgba(16,41,42,.8);color:var(--text);font-size:22px;cursor:pointer;line-height:1}
+.show .prev{left:12px}.show .next{right:12px}
+.dots{margin:12px 0 0}.dots button{width:10px;height:10px;border-radius:50%;border:0;margin:0 5px;background:var(--line);cursor:pointer;padding:0}.dots button.on{background:var(--ember)}
+/* features */
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:20px}
+.feat div{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;text-align:left}.feat b{display:block;color:var(--ember2);font-size:18px}.feat span{color:var(--mut);font-size:14px}
+/* video */
+.vid{position:relative;margin:20px auto 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);aspect-ratio:16/9;background:#081313 center/cover}
+.vid video{width:100%;height:100%;display:block;object-fit:cover}
+.vid .play{position:absolute;inset:0;margin:auto;width:76px;height:76px;border-radius:50%;border:0;background:linear-gradient(180deg,var(--ember2),var(--ember));color:#2a0f04;font-size:30px;cursor:pointer;box-shadow:0 6px 24px rgba(0,0,0,.5)}
+footer{margin:40px 0 0;font-size:13px}footer a{color:var(--mut)}
+@media (max-width:560px){a.b{min-width:0;width:100%;margin:6px 0}.show button{display:none}}
+@media (prefers-reduced-motion:reduce){.show figure{transition:none}}
+</style></head><body><main>
+<div class="tag">Idle pixel RPG</div><h1>Ember &amp; Ore</h1><p>Heroes, mining, gathering, dungeons and parties. Free to play on PC, in your browser, or on your phone, with one account everywhere.</p>
+<div class="btns"><a class="b p" href="game/">Play in your browser</a><a class="b s" href="https://github.com/blakesdacreator/ember-and-ore-play/releases/latest">Download for Windows</a><a class="b s" href="https://github.com/blakesdacreator/ember-and-ore-play/releases/download/android/Ember-and-Ore.apk">Download for Android</a><a class="b s" href="__DOWNLOAD__">Linux / Steam Deck</a></div>
+
+<div class="show" id="show" aria-roledescription="carousel" aria-label="Screenshots">
+ <figure class="on"><img src="media/shot1.webp" width="1280" height="720" alt="The Ember &amp; Ore title screen over the town of Lanternhold"><figcaption>Welcome to Lanternhold</figcaption></figure>
+ <figure><img data-src="media/shot2.webp" width="1280" height="720" alt="Choosing a class and appearance for a new hero"><figcaption>Pick from 26 classes and make the hero yours</figcaption></figure>
+ <figure><img data-src="media/shot3.webp" width="1280" height="720" alt="A necromancer fighting in the green forests of Mossmere Vale"><figcaption>Heroes fight, gather and level up on their own</figcaption></figure>
+ <figure><img data-src="media/shot4.webp" width="1280" height="720" alt="Red and green rooftops of the capital city Greenhaven"><figcaption>Explore huge capital cities like Greenhaven</figcaption></figure>
+ <figure><img data-src="media/shot5.webp" width="1280" height="720" alt="Glowing domes of the starlit city Astralis"><figcaption>12 realms, from green vales to starlit cities</figcaption></figure>
+ <figure><img data-src="media/shot6.webp" width="1280" height="720" alt="A hero riding a gryphon high over a forested island"><figcaption>Hire a gryphon or ride your own mount over the world</figcaption></figure>
+ <figure><img data-src="media/shot7.webp" width="1280" height="720" alt="Tapping a crystal creature in the Rift for shards"><figcaption>Tap through the Rift for bonus upgrades</figcaption></figure>
+ <figure><img data-src="media/shot8.webp" width="1280" height="720" alt="The character sheet with specs, summons and gear slots"><figcaption>Build your spec: damage, tank or support</figcaption></figure>
+ <button class="prev" aria-label="Previous screenshot">&#8249;</button><button class="next" aria-label="Next screenshot">&#8250;</button>
+</div>
+<div class="dots" id="dots"></div>
+
+<div class="feat">
+ <div><b>26 classes</b><span>Wardens, necromancers, chronomancers, bards and more, each with damage, tank and support specs.</span></div>
+ <div><b>Keeps playing while you're away</b><span>Your heroes fight, mine and craft while you're offline and you collect it all when you come back.</span></div>
+ <div><b>Fly anywhere</b><span>Tame mounts, then take to the skies on dragons.</span></div>
+ <div><b>Play together</b><span>Parties, dungeons, chat and a player market, on one account across every device.</span></div>
+</div>
+
+<h2>See it in action</h2><p>About 20 seconds of real gameplay.</p>
+<div class="vid" id="vid" style="background-image:url(media/gameplay-poster.jpg)"><button class="play" aria-label="Play the gameplay video">&#9654;</button></div>
+
+<div class="card"><b>Latest update: 1.1.28</b> <small>(Ascension that matters: Boons, Summit arts and new goals for the long climb)</small><br><small>The Windows app and the phone version update themselves and ask you to restart when a new update is ready.</small></div>
+<div class="card"><b>Phone or tablet</b><br><small>Open "Play in your browser", then Add to Home Screen (iPhone/iPad: Share button; Android: browser menu).</small></div>
+<footer><a href="privacy.html">Privacy Policy</a></footer>
+</main>
+<script>
+(()=>{/* screenshots: only the first loads with the page; the rest load once the page has finished loading */
+const box=document.getElementById('show'),fs=[...box.querySelectorAll('figure')],dots=document.getElementById('dots');let i=0,t=null;
+const load=f=>{const im=f.querySelector('img');if(im.dataset.src){im.src=im.dataset.src;delete im.dataset.src}};
+fs.forEach((f,k)=>{const d=document.createElement('button');d.setAttribute('aria-label','Screenshot '+(k+1));d.onclick=()=>{go(k);again()};dots.appendChild(d)});
+const go=k=>{i=(k+fs.length)%fs.length;load(fs[i]);load(fs[(i+1)%fs.length]);fs.forEach((f,n)=>f.classList.toggle('on',n===i));[...dots.children].forEach((d,n)=>d.classList.toggle('on',n===i))};
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const again=()=>{clearInterval(t);if(!calm)t=setInterval(()=>{if(!document.hidden)go(i+1)},4500)};
+box.querySelector('.prev').onclick=()=>{go(i-1);again()};box.querySelector('.next').onclick=()=>{go(i+1);again()};
+box.onmouseenter=()=>clearInterval(t);box.onmouseleave=again;
+let sx=null;box.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});box.addEventListener('touchend',e=>{if(sx==null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40){go(i+(dx<0?1:-1));again()}sx=null});
+go(0);addEventListener('load',()=>{load(fs[1]);again()});
+/* video: nothing downloads until it scrolls into view (or until tapped on a data-saver connection) */
+const v=document.getElementById('vid'),saver=navigator.connection&&navigator.connection.saveData;
+const start=auto=>{if(v.querySelector('video'))return;const e=document.createElement('video');e.src='media/gameplay.mp4';e.poster='media/gameplay-poster.jpg';e.muted=true;e.loop=true;e.playsInline=true;e.setAttribute('playsinline','');e.preload='auto';if(!auto)e.controls=true;v.textContent='';v.appendChild(e);e.play().catch(()=>{e.controls=true})};
+v.querySelector('.play').onclick=()=>start(false);
+if(!saver&&!calm&&'IntersectionObserver' in window){const o=new IntersectionObserver(es=>{if(es.some(x=>x.isIntersecting)){o.disconnect();start(true)}},{rootMargin:'200px'});addEventListener('load',()=>o.observe(v))}
+})();
+</script>
+</body></html>
