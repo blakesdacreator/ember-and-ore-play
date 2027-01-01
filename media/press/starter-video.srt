@@ -1,0 +1,179 @@
+1
+00:00:00,000 --> 00:00:01,747
+Welcome to Ember & Ore.
+
+2
+00:00:01,747 --> 00:00:05,664
+It's a free idle RPG, which means your heroes keep working,
+
+3
+00:00:05,664 --> 00:00:07,833
+even after you close the game.
+
+4
+00:00:07,833 --> 00:00:09,400
+Here's how to start.
+
+5
+00:00:10,000 --> 00:00:10,848
+Press Play.
+
+6
+00:00:10,848 --> 00:00:12,445
+You don't need an account.
+
+7
+00:00:12,445 --> 00:00:15,540
+You can make a free one later, to keep your heroes safe.
+
+8
+00:00:16,140 --> 00:00:17,781
+First, make your hero.
+
+9
+00:00:17,781 --> 00:00:20,243
+There are 25 classes to choose from.
+
+10
+00:00:20,243 --> 00:00:21,123
+Not sure?
+
+11
+00:00:21,123 --> 00:00:23,292
+Try one marked Good first hero.
+
+12
+00:00:23,292 --> 00:00:26,810
+The Warden is tough, and heals with every shield slam.
+
+13
+00:00:27,410 --> 00:00:30,291
+Pick a look, or shape every detail yourself.
+
+14
+00:00:30,291 --> 00:00:33,230
+Then give your hero a name, and press Create.
+
+15
+00:00:33,830 --> 00:00:36,158
+You start in the town of Lanternhold.
+
+16
+00:00:36,158 --> 00:00:37,457
+See the Guide box?
+
+17
+00:00:37,457 --> 00:00:39,461
+It always shows your next step.
+
+18
+00:00:39,461 --> 00:00:42,710
+Click the top line, and your hero walks there for you.
+
+19
+00:00:43,310 --> 00:00:44,725
+This is Elder Maren.
+
+20
+00:00:44,725 --> 00:00:45,976
+Accept her quest,
+
+21
+00:00:45,976 --> 00:00:48,970
+then click the Guide again to go to the monsters.
+
+22
+00:00:49,570 --> 00:00:53,115
+Click a monster to select it, and double-click to attack.
+
+23
+00:00:53,115 --> 00:00:55,141
+On a phone, just tap it twice.
+
+24
+00:00:55,141 --> 00:00:57,561
+Then press 1 to use your class skill.
+
+25
+00:00:57,561 --> 00:00:59,700
+When it recharges, use it again.
+
+26
+00:01:00,300 --> 00:01:03,570
+Beat three, then head back to Maren for your reward.
+
+27
+00:01:04,170 --> 00:01:05,318
+Found new gear?
+
+28
+00:01:05,318 --> 00:01:07,670
+Open your bags, and press Equip best.
+
+29
+00:01:07,670 --> 00:01:08,600
+Leveled up?
+
+30
+00:01:08,600 --> 00:01:11,280
+Open your character, and spend your points.
+
+31
+00:01:11,880 --> 00:01:15,085
+To gather, click a rock, a tree, or a fishing spot,
+
+32
+00:01:15,085 --> 00:01:17,110
+and your hero keeps gathering.
+
+33
+00:01:17,710 --> 00:01:19,502
+Now, here's the best part.
+
+34
+00:01:19,502 --> 00:01:21,182
+Auto-Play is already on.
+
+35
+00:01:21,182 --> 00:01:22,807
+Leave a new hero alone,
+
+36
+00:01:22,807 --> 00:01:26,000
+and they'll fight and hand in quests by themselves.
+
+37
+00:01:26,600 --> 00:01:28,392
+You can even close the game.
+
+38
+00:01:28,392 --> 00:01:30,924
+Your heroes carry on for up to four hours,
+
+39
+00:01:30,924 --> 00:01:32,558
+and longer with upgrades.
+
+40
+00:01:32,558 --> 00:01:35,670
+When you come back, your levels and loot are waiting.
+
+41
+00:01:36,270 --> 00:01:37,849
+That's all you need.
+
+42
+00:01:37,849 --> 00:01:41,251
+If you get stuck, the wiki in Help has the answer.
+
+43
+00:01:41,251 --> 00:01:43,620
+There are 12 worlds, 86 dungeons,
+
+44
+00:01:43,620 --> 00:01:46,293
+and some very large dragons out there.
+
+45
+00:01:46,293 --> 00:01:48,480
+Play free, at emberandore.net.
